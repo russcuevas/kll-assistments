@@ -220,9 +220,12 @@ $random_id = $current_date . '-' . $next_sequence;
                                 <div class="form-group form-float">
                                     <div class="form-line">
                                         <select id="strand" name="strand" required class="form-control">
-                                            <option value="HUMSS">HUMSS</option>
+                                            <option value="Academics">Academics</option>
+                                            <option value="ICT">ICT</option>
+                                            <option value="HE">HE</option>
                                             <option value="ABM">ABM</option>
                                             <option value="STEM">STEM</option>
+                                            <option value="HUMSS">HUMSS</option>
                                         </select>
                                         <label class="form-label">Strand</label>
                                     </div>
